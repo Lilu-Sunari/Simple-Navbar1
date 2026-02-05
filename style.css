@@ -1,0 +1,43 @@
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:cursive
+
+}
+
+body{
+    background-color: aliceblue;
+
+
+}
+.nav-container{
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 35px;
+}
+.logo{
+    background-color: black;
+    font-weight: bold;
+    font-size: 22px;
+}
+.nav-links{
+    display: flex;
+    list-style-type: none;
+    gap:25px;
+    
+}
+.nav-links li a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+}
+.nav-links li a:hover{
+    color:white;
+    background-color: blue;
+
+}
